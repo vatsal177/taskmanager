@@ -1,0 +1,17 @@
+{
+"name": "V's TaskFlow",
+"short_name": "TaskFlow",
+"start_url": ".",
+"display": "standalone",
+"background_color": "#0f1724",
+"theme_color": "#0f1724",
+"description": "Fast, offline-capable task manager with calendar, gestures, and shortcuts.",
+"icons": [
+{
+"src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1724'/%3E%3Cpath d='M20 34l7 7 17-17' stroke='%237ee787' stroke-width='6' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E",
+"sizes": "64x64",
+"type": "image/svg+xml",
+"purpose": "any"
+}
+]
+}
